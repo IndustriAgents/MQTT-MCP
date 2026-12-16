@@ -1,5 +1,7 @@
 # MQTT MCP Server
 
+[Quick start](#quick-start-local) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 [![CI](https://github.com/IndustriAgents/MQTT-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/MQTT-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
@@ -526,3 +528,7 @@ implemented tool coverage, policy changes, test requirements and remaining limit
 The local status tool exposes `capabilities`; backend support does not establish device permission or reachability.
 
 The observed Sparkplug registry distinguishes historical/transient samples from current values, fences unmatched deaths, and reports edge-wide sequence discontinuities. Details and the remaining roadmap are in [protocol research](docs/protocol-research.md).
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
