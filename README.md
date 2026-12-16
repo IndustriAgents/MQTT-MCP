@@ -1,10 +1,3 @@
-> **0.3.0 package and tool migration:** Install `industriagents-mqtt-mcp`
-> from npm (requires uv) or PyPI; the command remains `mqtt-mcp`.
-> The advertised catalog now contains **9 tools**. Older tool names in
-> the examples below remain compatibility calls. See the
-> [architecture and canonical tool guide](docs/architecture.md)
-> and [release guide](docs/release.md).
-
 # MQTT MCP Server
 
 [![CI](https://github.com/IndustriAgents/MQTT-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/MQTT-MCP/actions/workflows/ci.yml)
@@ -71,6 +64,13 @@ MQTT-MCP/                  — this repository (mirrored into IndustriConnect as
 ```
 
 ## Install
+
+> **0.3.0 package and tool migration:** Install `industriagents-mqtt-mcp`
+> from npm (requires uv) or PyPI; the command remains `mqtt-mcp`.
+> The advertised catalog now contains **9 tools**. Older tool names in
+> the examples below remain compatibility calls. See the
+> [architecture and canonical tool guide](docs/architecture.md)
+> and [release guide](docs/release.md).
 
 Requires Python 3.10+, [uv](https://docs.astral.sh/uv/), and an MQTT broker (see below).
 
