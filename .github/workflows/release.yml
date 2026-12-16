@@ -13,7 +13,7 @@ permissions:
   contents: read
 jobs:
   build:
-    uses: IndustriAgents/.github/.github/workflows/adapter-build.yml@de57b4e5d3b2e88694dc809ad2f867767cc2d745
+    uses: IndustriAgents/.github/.github/workflows/adapter-build.yml@efc12836cb2c70eecf85419095edcdd4e1da6968
     with:
       server: mqtt-python
       release_tag: ${{ inputs.release_tag || '' }}
