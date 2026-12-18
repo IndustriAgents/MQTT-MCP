@@ -1,5 +1,6 @@
-> **0.3.0 package and tool migration:** Install `industriagents-mqtt-mcp`
-> from npm (requires uv) or PyPI; the command remains `mqtt-mcp`.
+> **0.3.0 package and tool migration:** Install `mqtt-sparkplug-mcp-server`
+> from npm (requires uv) or PyPI (0.3.0 was published as
+> `industriagents-mqtt-mcp`); the command remains `mqtt-mcp`.
 > The advertised catalog now contains **9 tools**. Older tool names in
 > the examples below remain compatibility calls. See the
 > [architecture and canonical tool guide](../docs/architecture.md)

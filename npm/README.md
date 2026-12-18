@@ -1,4 +1,4 @@
-# industriagents-mqtt-mcp
+# mqtt-sparkplug-mcp-server
 
 MQTT MCP server for local stdio clients. This npm package includes
 the exact Python wheel from the same release; it does not implement a second
@@ -8,10 +8,10 @@ Native protocol libraries, network permissions and hardware remain necessary
 for the corresponding live backend.
 
 ```sh
-npx -y industriagents-mqtt-mcp@0.3.0
+npx -y mqtt-sparkplug-mcp-server
 ```
 
-The equivalent Python installation is `uvx --from industriagents-mqtt-mcp==0.3.0 mqtt-mcp`.
+The equivalent Python installation is `uvx mqtt-sparkplug-mcp-server`.
 Use `mqtt-mcp --help` for configuration. All output on stdout after startup
 is MCP JSON-RPC. Environment variables and CLI options are passed unchanged.
 Writes are disabled by default. See the repository's [architecture and tool

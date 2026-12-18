@@ -12,10 +12,9 @@ from pathlib import Path
 
 repo = Path(__file__).resolve().parents[1]
 package = json.loads((repo / "npm/package.json").read_text())
-stem = (
-    package["name"]
-    .removeprefix("industriagents-")
-    .removesuffix("-mcp")
+# The command named after the package, or the only one.
+command = (
+    package["name"] if package["name"] in package["bin"] else next(iter(package["bin"]))
 )
 mode = sys.argv[1]
 wheel_name = package["name"].replace("-", "_") + "-" + package["version"] + "-py3-none-any.whl"
@@ -43,11 +42,11 @@ if mode == "npm":
     launcher = (
         artifact_root
         / "node_modules"
-        / ("industriagents-" + stem + "-mcp")
+        / package["name"]
         / "bin/cli.mjs"
     )
 cmd = (
-    ["uv", "tool", "run", "--isolated", "--from", str(wheel), stem + "-mcp"]
+    ["uv", "tool", "run", "--isolated", "--from", str(wheel), command]
     if mode == "python"
     else ["node", "--", str(launcher)]
 )
