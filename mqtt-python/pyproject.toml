@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "industriagents-mqtt-mcp"
+name = "mqtt-sparkplug-mcp-server"
 version = "0.3.0"
 description = "MQTT + Sparkplug B MCP server"
 readme = "README.md"
@@ -37,6 +37,7 @@ Repository = "https://github.com/IndustriAgents/MQTT-MCP"
 
 [project.scripts]
 mqtt-mcp = "mqtt_mcp.cli:main"
+mqtt-sparkplug-mcp-server = "mqtt_mcp.cli:main"
 
 [dependency-groups]
 dev = [

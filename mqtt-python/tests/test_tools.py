@@ -96,7 +96,7 @@ async def test_server_info_reports_this_package():
     finally:
         mqtt_server.set_settings(None)
     assert init.serverInfo.name == "MQTT-Control"
-    assert init.serverInfo.version == importlib.metadata.version("industriagents-mqtt-mcp")
+    assert init.serverInfo.version == importlib.metadata.version("mqtt-sparkplug-mcp-server")
 
 
 async def test_tool_list_and_annotations():

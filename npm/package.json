@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-mqtt-mcp",
+  "name": "mqtt-sparkplug-mcp-server",
   "version": "0.3.0",
   "description": "Independent MQTT MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "mqtt-mcp": "bin/cli.mjs"
+    "mqtt-mcp": "bin/cli.mjs",
+    "mqtt-sparkplug-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",
